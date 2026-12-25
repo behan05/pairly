@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Pairly V1 is closed and no longer maintained.**
+> Its successor is [GrowsChat](https://growschat.com), a social platform to make friends, practice languages, join groups and try random chat, by Divine Ellips.
+> GrowsChat is closed source. No issues or pull requests are accepted here.
+
+---
+
 ![version](https://img.shields.io/badge/version-v0.1.0--beta-blue)
 
 ---
